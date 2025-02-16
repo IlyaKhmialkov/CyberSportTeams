@@ -1,0 +1,406 @@
+[
+  {
+    "ContainingType": "CyberSportTeams.Controllers.CompositionController",
+    "Method": "GetAllCompositions",
+    "RelativePath": "api/compositions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.CompositionController",
+    "Method": "CreateComposition",
+    "RelativePath": "api/compositions",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "teamId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "gameId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "createCompositionDTO",
+        "Type": "CyberSportTeams.DTO.Create.CreateCompositionDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.CompositionController",
+    "Method": "DeleteComposition",
+    "RelativePath": "api/compositions",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.CompositionController",
+    "Method": "GetComposition",
+    "RelativePath": "api/compositions/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "EndpointName": "GetComposition"
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.CompositionController",
+    "Method": "UpdateComposition",
+    "RelativePath": "api/compositions/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updateCompositionDTO",
+        "Type": "CyberSportTeams.DTO.Update.UpdateCompositionDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.GameController",
+    "Method": "GetAllGames",
+    "RelativePath": "api/games",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.GameController",
+    "Method": "CreateGame",
+    "RelativePath": "api/games",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createGameDTO",
+        "Type": "CyberSportTeams.DTO.Create.CreateGameDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.GameController",
+    "Method": "DeleteGame",
+    "RelativePath": "api/games",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.GameController",
+    "Method": "GetGame",
+    "RelativePath": "api/games/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "EndpointName": "GetGame"
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.GameController",
+    "Method": "UpdateGame",
+    "RelativePath": "api/games/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updateGameDTO",
+        "Type": "CyberSportTeams.DTO.Update.UpdateGameDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.GameController",
+    "Method": "GetGamesByIds",
+    "RelativePath": "api/games/ids/({ids})",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ids",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "EndpointName": "GamesByIds"
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.PlayerGameController",
+    "Method": "GetAllPlayerGames",
+    "RelativePath": "api/player-games",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.PlayerGameController",
+    "Method": "CreatePlayerGame",
+    "RelativePath": "api/player-games",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "playerId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "gameId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "createPlayerGameDTO",
+        "Type": "CyberSportTeams.DTO.Create.CreatePlayerGameDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.PlayerGameController",
+    "Method": "DeletePlayerGame",
+    "RelativePath": "api/player-games",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "playerId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "gameId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.PlayerController",
+    "Method": "GetAllPlayers",
+    "RelativePath": "api/players",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.PlayerController",
+    "Method": "CreatePlayer",
+    "RelativePath": "api/players",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createPlayerDTO",
+        "Type": "CyberSportTeams.DTO.Create.CreatePlayerDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.PlayerController",
+    "Method": "DeletePlayer",
+    "RelativePath": "api/players",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.PlayerController",
+    "Method": "GetPlayer",
+    "RelativePath": "api/players/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "EndpointName": "GetPlayer"
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.PlayerController",
+    "Method": "UpdatePlayer",
+    "RelativePath": "api/players/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updatePlayerDTO",
+        "Type": "CyberSportTeams.DTO.Update.UpdatePlayerDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.TeamController",
+    "Method": "GetAllTeams",
+    "RelativePath": "api/teams",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.TeamController",
+    "Method": "CreateTeam",
+    "RelativePath": "api/teams",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createTeamDTO",
+        "Type": "CyberSportTeams.DTO.Create.CreateTeamDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.TeamController",
+    "Method": "DeleteTeam",
+    "RelativePath": "api/teams",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.TeamController",
+    "Method": "GetTeam",
+    "RelativePath": "api/teams/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "EndpointName": "GetTeam"
+  },
+  {
+    "ContainingType": "CyberSportTeams.Controllers.TeamController",
+    "Method": "UpdateTeam",
+    "RelativePath": "api/teams/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updateTeamDTO",
+        "Type": "CyberSportTeams.DTO.Update.UpdateTeamDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
